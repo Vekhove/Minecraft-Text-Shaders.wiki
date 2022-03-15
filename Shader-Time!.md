@@ -64,7 +64,9 @@ The `Position` variable is being added to a `vec3`. This moves all the vertices 
 vertexColor = Color * texelFetch(Sampler2, UV2 / 16, 0);
 ```
 This line, as explained above, decides the colour of the text. The colour from the game is multiplied by the colour of the texture. However, you can change this to any colour you like. 
+
+This will make all text red!
 ```vsh
 vertexColor = vec4(1.0, 0.0, 0.0, 1.0);
 ```
-This will make all text red!
+I chose these two examples as they are most related to the next stage - editing the colour and position of text.
