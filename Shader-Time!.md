@@ -59,3 +59,12 @@ gl_Position = ProjMat * ModelViewMat * vec4(Position + vec3(0.0, -5.0, 0.0), 1.0
 ```
 I explained this line earlier, but this part `vec4(Position + vec3(0.0, -5.0, 0.0), 1.0)` is where the magic happens.
 The `Position` variable is being added to a `vec3`. This moves all the vertices up by adding 5 to the current position.
+
+```vsh
+vertexColor = Color * texelFetch(Sampler2, UV2 / 16, 0);
+```
+This line, as explained above, decides the colour of the text. The colour from the game is multiplied by the colour of the texture. However, you can change this to any colour you like. 
+```vsh
+vertexColor = vec4(1.0, 0.0, 0.0, 1.0);
+```
+This will make all text red!
