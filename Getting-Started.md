@@ -1,5 +1,6 @@
 I'm going to assume you know what a resource pack is and that you have at least a little bit of experience programming.
 I'll explain some terms, especially those related to shader program, but it's recommended that you know some stuff.
+If you know what you're doing, or just want to see the final result, [click here](https://github.com/Vekhove/Minecraft-Text-Shaders/wiki/The-Cool-Stuff).
 
 ### Resource Pack
 As you now know, it's possible to create these shaders completely vanilla, by using a resource pack.
@@ -12,7 +13,7 @@ Minecraft comes with three files used for basic text, you can view these in your
 
 ![Different shaders in the minecraft jar](https://user-images.githubusercontent.com/46502463/158456085-a83dc6e1-d9cf-4ea1-a8ca-5fda4892c51a.png)
 
-As you can see, there are a lot of different shaders that you can experiment with. The ones we'll use today are the `rendertype_text` ones. These are responsible for how a lot of text looks like. They're used in titles, the inventory, but most importantly - in chat!
+As you can see, there are a lot of different shaders that you can experiment with. The ones we'll use today are the `rendertype_text` ones. These are responsible for all of the text in Minecraft looks like, except nametags. They're used in titles, the inventory, but most importantly - in chat!
 
 Those files should be copied from the vanilla jar into your resource pack. <br>
 Alternatively, you can create these files in your resource pack.
