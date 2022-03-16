@@ -114,6 +114,7 @@ void main() {
 }
 ```
 This shader creates this effect.
+
 ![Bouncing, pulsing text](https://user-images.githubusercontent.com/46502463/158692683-a592c26f-3b80-4dcb-83dc-440a372bb48d.gif)
 
 Using sine again, we add to the y position. This will add a number between -1 and 1, and gradually go between them, creating a smooth animation.
