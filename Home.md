@@ -10,7 +10,7 @@ Things like this:
 
 #### What is a core shader?
 You probably know what a Minecraft shader is, and you've probably used them before, whether it be with Optifine or Iris, and they're pretty cool.
-However, a _core_ shader is created in a vanilla Minecraft resource pack. This has been available since 1.17, but not many people know about it or how to use it.
+However, a _core_ shader is created in a vanilla Minecraft resource pack. This has been available since 1.17, but not many people know about them or how to use them.
 There have been _incredible_ creations made by people like [onnowhere](https://github.com/onnowhere/core_shaders) and [ValintCsala](https://github.com/BalintCsala/VanillaPuddingTart),
 and a lot of resources for making shaders.
 * [Minecraft Shaders Wiki](https://github.com/ShockMicro/Minecraft-Shaders/wiki)
