@@ -171,6 +171,6 @@ A plugin like (RoseChat)[https://github.com/Rosewood-Development/RoseChat] (made
 
 Well, that's it! The end!
 Hopefully I've taught you a bit about shaders as well as how to create some cool shit!
-If you have any problems, or want to correct any information here (I fully accept I might not know something), feel free to create an issue or DM me on Discord at Lilac#1515.
+If you have any problems, or want to correct any information here (I fully accept that I might not know something), feel free to create an issue or DM me on Discord at Lilac#1515.
 
 
