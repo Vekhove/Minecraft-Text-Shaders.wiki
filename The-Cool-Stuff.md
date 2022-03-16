@@ -41,7 +41,7 @@ Under `uniforms`, the GameTime line needs to be added, this allows the variable 
         { "name": "FogEnd", "type": "float", "count": 1, "values": [ 1.0 ] },
         { "name": "FogColor", "type": "float", "count": 4, "values": [ 0.0, 0.0, 0.0, 0.0 ] },
         { "name": "FogShape", "type": "int", "count": 1, "values": [ 0 ] },
-		{ "name": "GameTime", "type": "float", "count": 1, "values": [0]}
+	{ "name": "GameTime", "type": "float", "count": 1, "values": [0]}
     ]
 ```
 Done!
