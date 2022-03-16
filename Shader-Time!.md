@@ -15,7 +15,7 @@ This defines what happens in the shader.
 I'll explain each line quickly.
 ```vsh
 void main() {
-    // 'Mat', short for matrix, can be a little confusing. You can think of these as positions.
+    // 'Mat', short for matrix, can be a little confusing. You can think of these as 3D positions.
     // This multiplies the projection position, object position and vertex position
     gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);
 
