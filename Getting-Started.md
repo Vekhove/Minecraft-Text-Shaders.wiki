@@ -1,5 +1,5 @@
 I'm going to assume you know what a resource pack is and that you have at least a little bit of experience programming.
-I'll explain some terms, especially those related to shader program, but it's recommended that you know some stuff.
+I'll explain some terms, especially those related to shader programming, but it's recommended that you know some stuff.
 If you know what you're doing, or just want to see the final result, [click here](https://github.com/Vekhove/Minecraft-Text-Shaders/wiki/The-Cool-Stuff).
 
 ### Resource Pack
@@ -8,12 +8,12 @@ Once you've got your resource pack, you'll need to create a folder called `shade
 
 ![The shaders folder in the minecraft directory](https://user-images.githubusercontent.com/46502463/158455436-219fe40e-cf7b-452b-85eb-0706f64c6f5f.png)
 
-After this, your free to create directories as you wish, but Minecraft has a `core` folder so I'll be using one too.
+After this, you're free to create directories as you wish, but Minecraft has a `core` folder so I'll be using one too.
 Minecraft comes with three files used for basic text, you can view these in your <version>.jar file.
 
 ![Different shaders in the minecraft jar](https://user-images.githubusercontent.com/46502463/158456085-a83dc6e1-d9cf-4ea1-a8ca-5fda4892c51a.png)
 
-As you can see, there are a lot of different shaders that you can experiment with. The ones we'll use today are the `rendertype_text` ones. These are responsible for all of the text in Minecraft looks like, except nametags. They're used in titles, the inventory, but most importantly - in chat!
+As you can see, there are a lot of different shaders that you can experiment with. The ones we'll use today are the `rendertype_text` ones. These are responsible for what all of the text in Minecraft looks like, except nametags. They're used in titles, the inventory, but most importantly - in chat!
 
 Those files should be copied from the vanilla jar into your resource pack. <br>
 Alternatively, you can create these files in your resource pack.
@@ -83,8 +83,8 @@ This is a vertex shader, these typically define how the vertices act.
     ]
 }
 ```
-We won't be touching this file, but if you wanted to rename your other files, you should update the `vertex` and `fragment` parts of this file.
-The `attributes` are useful as they can be used as inputs for the vertex shader file.
+We won't be touching this file much, but if you wanted to rename your other files, you should update the `vertex` and `fragment` parts of this file.
+The `attributes` are useful as they can be used as inputs for the shader files.
 
 #### rendertype_text.fsh
 ```fsh
