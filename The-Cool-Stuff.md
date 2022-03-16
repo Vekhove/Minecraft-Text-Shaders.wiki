@@ -168,7 +168,7 @@ if (Color.xyz == vec3(255, 255, 254) / 255) {
 Be careful of what colours you overwrite though, as you may need to use them elsewhere. Personally I'd recommend colours that are pretty close to other colours, ones that wouldn't be noticable.
 One major limitation of this is, however, that you won't be able to use some colours. You can probably avoid this, but restricting the use of some  specific colours on a multiplayer server isn't easy - I'm not even sure of any plugins that allow this.
 
-A plugin like (RoseChat)[https://github.com/Rosewood-Development/RoseChat] (made by me) is incredibly useful for this, as, when a player sends a message containing #FFFFFE, it can automatically be changed to #FFFFFF. You can also allow players to create these effects in different ways, such as typing <bounce>Text</bounce>, and `Text` will bounce in chat.
+A plugin like [RoseChat](https://github.com/Rosewood-Development/RoseChat) (made by me) is incredibly useful for this, as, when a player sends a message containing #FFFFFE, it can automatically be changed to #FFFFFF. You can also allow players to create these effects in different ways, such as typing <bounce>Text</bounce>, and `Text` will bounce in chat.
 
 Well, that's it! The end!
 Hopefully I've taught you a bit about shaders as well as how to create some cool shit!
