@@ -1,7 +1,7 @@
 Now that you (hopefully) understand what is happening, we can finally get on to the most exciting part.
 Unfortunately, this requires a bit of math, but don't worry! It's not too hard.
 
-After undo your changes your file should look a bit like this,
+After undoing your changes, your file should look a bit like this,
 ```vsh
 #version 150
 
@@ -79,7 +79,7 @@ As the GameTime variable is now available to us, we can do things like this!
 ![Pulsing text](https://user-images.githubusercontent.com/46502463/158691510-d82740c6-6044-4c78-baa0-fff911161e3d.gif)
 
 This is done by using sine to constrain the GameTime to between -1 and 1, multiplying it by 5000 for the speed.
-You can also use decimals in vectors. This is in the first parameter of the vector, so it transitions between black (0) and red (1)
+This is in the first parameter of the vector (you can use normalised colours here), so it transitions between black (0) and red (1). It stays on black for longer, as it decreases to -1 before going back to positive numbers.
 ```vsh
 void main() {
 
@@ -95,7 +95,7 @@ void main() {
 }
 ```
 
-Next, we can maniuplate the vertices too. 
+Next, we can manipulate the vertices too. 
 You can create some cool effects while manipulating their positions.
 
 ```vsh
@@ -165,13 +165,14 @@ if (Color.xyz == vec3(255, 255, 254) / 255) {
     // Cool Effect 2!
 }
 ```
-Be careful of what colours you overwrite though, as you may need to use them elsewhere. Personally I'd recommend colours that are pretty close to other colours, ones that wouldn't be noticable.
+Be careful of what colours you overwrite, though, as you may need to use them elsewhere. Personally, I'd recommend colours that are pretty close to other colours, ones that wouldn't be noticable.
 One major limitation of this is, however, that you won't be able to use some colours. You can probably avoid this, but restricting the use of some  specific colours on a multiplayer server isn't easy - I'm not even sure of any plugins that allow this.
 
 A plugin like [RoseChat](https://github.com/Rosewood-Development/RoseChat) (made by me) is incredibly useful for this, as, when a player sends a message containing #FFFFFE, it can automatically be changed to #FFFFFF. You can also allow players to create these effects in different ways, such as typing <bounce>Text</bounce>, and `Text` will bounce in chat.
 
-Well, that's it! The end!
-Hopefully I've taught you a bit about shaders as well as how to create some cool shit!
-If you have any problems, or want to correct any information here (I fully accept that I might not know something), feel free to create an issue or DM me on Discord at Lilac#1515.
+Well, that's it! The end! <br/>
+Hopefully I've taught you a bit about shaders as well as how to create some cool shit!<br/>
+I hope you have fun messing around and creating your own shaders, if you do, I'd love to see what you create!
+If you have any problems, or want to correct any information here (I definitely don't know everything about shaders), feel free to create an issue or DM me on Discord at Lilac#1515.
 
 
