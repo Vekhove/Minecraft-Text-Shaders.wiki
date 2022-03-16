@@ -23,14 +23,14 @@ void main() {
     vertexDistance = fog_distance(ModelViewMat, IViewRotMat * Position, FogShape);
 
     // The vertexColor is exactly what it sounds like, the colour of the vertex
-    // This line multiplies the input colour (for example, if you colour text using &c) and multiplies it by the colour of the texture,
+    // This line multiplies the input colour (for example, if you colour text using &c) and multiplies it by the colour of the texture.
     vertexColor = Color * texelFetch(Sampler2, UV2 / 16, 0);
 
     // This returns the UV coordinate.
     texCoord0 = UV0;
 }
 ```
-You might be wondering what a vertex is, so I'll tell you! It's a point on a 3D object, but text isn't 3D, is it? Nope! However, it is still rendered in 3D, and text can even be moved back and forth. This is an example of where the vertices are on a letter. The shader is ran for each of these vertices, so each one can move independently.
+You might be wondering what a vertex is, so I'll tell you! It's a point on a 3D object, but text isn't 3D, is it? Well... it is rendered in a 3D space, and text can even be moved back and forth. This is an example of where the vertices are on a letter. The shader is ran for each of these vertices, so each one can move independently.
 
 ![Vertices](https://user-images.githubusercontent.com/46502463/158470520-4c9011df-c2a3-47f9-b065-e24b9191c093.png)
 
@@ -44,7 +44,7 @@ But that's okay! You can enable this setting in the Minecraft Launcher, when the
 Secondly, you can use F3+T to reload resource packs, so you don't need to go into the resource pack menu after every change.
 
 Here's the fun part, try editing some of it!
-You might do some cool things or make the game look like this...
+You might do some cool things, or make the game look like this...
 ![Unreadable Text](https://user-images.githubusercontent.com/46502463/158466718-b683bac9-b9b3-4235-a8d8-6c66d70033df.png)
 
 Some things I'd recommend you to test:
